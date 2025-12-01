@@ -58,11 +58,3 @@ Typical Keras floating-point models require several megabytes of memory. In cont
 * **VLSI System Design (VSD)** – for course material, mentorship, and project guidance
 * **SiFive** – for FE310-G002 RISC-V SoC documentation and architecture details
 
----
-
-If you want, I can also help you add:
-✅ Badges
-✅ Project structure section
-✅ Build instructions
-✅ Usage examples
-Just tell me!
